@@ -137,9 +137,16 @@ nav{gap:0 18px}
 /* 하는 일, 걸어온 길 */
 .blue{color:#1029a8}
 .path{list-style:none;margin:0;padding:0}
+.path li{display:flex;gap:9px}
+.path svg,.path img{flex:none;width:21px;height:14px;margin-top:calc(.875em - 7px)}
+.path svg:not(.flag){height:21px;margin-top:calc(.875em - 10.5px);padding:1px;fill:currentColor}
+.path .flag{box-shadow:0 0 0 1px #1b1d3340}
 .mail .acts{margin-top:20px;font:600 17px/1.4 var(--sans)}
 .mail .acts button{border:0;font:inherit;cursor:pointer}
 @media(max-width:640px){
 /* 휴대폰에서 경력이 한 줄에 들어가도록 */
-.path{font-size:min(17px,3.85vw);white-space:nowrap}
+.path{font-size:min(17px,3.6vw);white-space:nowrap}
+.path li{gap:6px}
+.path svg,.path img{width:18px;height:12px;margin-top:calc(.875em - 6px)}
+.path svg:not(.flag){height:18px;margin-top:calc(.875em - 9px)}
 }
