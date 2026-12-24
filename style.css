@@ -138,8 +138,6 @@ nav{gap:0 18px}
 .blue{color:#1029a8}
 .path{list-style:none;margin:0;padding:0}
 .mail .acts{margin-top:20px;font:600 17px/1.4 var(--sans)}
-.mail .acts a{padding-block:0;display:inline-flex;color:var(--ink)}
-.mail .acts a.line{color:var(--pale)}
 .mail .acts button{border:0;font:inherit;cursor:pointer}
 @media(max-width:640px){
 /* 휴대폰에서 경력이 한 줄에 들어가도록 */
